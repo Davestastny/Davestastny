@@ -35,6 +35,10 @@ Android and web app: event sign-ups, polls, announcements, membership fees paid 
 **[ViaGo Skutry](https://github.com/Davestastny/ViaGoSkutry)**: scooter rental web app · [live demo](https://via-go-skutry.vercel.app)
 `Angular` `TypeScript` `Vercel`
 
+**[Cryptography in C#](https://github.com/Davestastny/cryptography-csharp)**: classical and modern ciphers implemented from scratch
+`C#` `.NET 8` `Avalonia UI` `BigInteger`
+Affine, Playfair, ADFGVX, RSA with Miller–Rabin key generation, and a file digital signature using a hand-written SHA3-512 (Keccak).
+
 ---
 
 ### 🌱 Currently learning
