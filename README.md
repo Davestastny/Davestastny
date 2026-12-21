@@ -18,4 +18,4 @@ Angular · TypeScript · Ionic · C# · ASP.NET Core · Entity Framework · Blaz
 
 ### Contact
 
-[davestastny@email.cz](mailto:davestastny@email.cz) · [d_stastny@utb.cz](mailto:d_stastny@utb.cz) · [Portfolio](https://davestastny.github.io/Dave-Portfolio/) · [Instagram](https://instagram.com/dejvstastny) · [Facebook](https://www.facebook.com/profile.php?id=100009428596222)
+[davestastny@email.cz](mailto:davestastny@email.cz) · [Portfolio](https://davestastny.github.io/Dave-Portfolio/) · [Instagram](https://instagram.com/dejvstastny) · [Facebook](https://www.facebook.com/profile.php?id=100009428596222)
