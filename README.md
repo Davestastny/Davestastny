@@ -11,7 +11,6 @@ Looking for a part-time job alongside school.
 - **[SportsTeamManager](https://github.com/Davestastny/SportsTeamManager)** – web app for managing a sports team (ASP.NET Core MVC, EF Core, MySQL)
 - **[Team Portal](https://github.com/PavelJ04/team-portal)** – mobile app for a sports team, built in a team of two (Angular, Ionic, Firebase)
 - **[cryptography-csharp](https://github.com/Davestastny/cryptography-csharp)** – ciphers, RSA and a digital signature written from scratch (C#, Avalonia)
-- **[ViaGo Skutry](https://github.com/Davestastny/ViaGoSkutry)** – scooter rental website (Angular) · [demo](https://via-go-skutry.vercel.app)
 
 ### Stack
 
