@@ -1,17 +1,54 @@
-<h1 align="center">Hi 👋, I'm David</h1>
-<h3 align="center">Studying Programming</h3>
+## Hi, I'm David 👋
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=davestastny" alt="davestastny" /></a> </p>
+Full-stack developer focused on **Angular** and **C# / .NET**.
+3rd-year **Software Engineering** student (Bc.) at Tomas Bata University in Zlín, Czech Republic.
 
-- 🌱 I’m currently learning **c#, js, php - laravel**
+I like building complete apps, from the database and API to the UI. On the front end I enjoy Angular's components and services, and on the back end I work mostly with ASP.NET Core and Entity Framework.
 
-- 📫 How to reach me **davestastny@email.cz**
+🔎 **Open to a part-time job** alongside my studies.
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-</p>
+---
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+### 🛠 Tech stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=davestastny&show_icons=true&locale=en" alt="davestastny" /></p>
+**Frontend:** Angular · TypeScript · Ionic · Blazor · HTML / CSS
+**Backend:** C# · ASP.NET Core (MVC, Web API) · Entity Framework Core · ASP.NET Identity
+**Data & infra:** PostgreSQL · MySQL · Firebase · Docker · .NET Aspire · Keycloak
+**Testing & tools:** xUnit · Moq · Playwright · Git · Vercel
+
+---
+
+### 🚀 Featured projects
+
+**[UTB.Minute](https://github.com/Davestastny/UTB.Minute)**: canteen ordering system built as microservices
+`.NET Aspire` `ASP.NET Core Web API` `Blazor` `PostgreSQL` `Keycloak` `SSE`
+Separate admin and canteen clients, role-based login with Keycloak (OIDC), real-time order updates via Server-Sent Events, optimistic locking and 22 integration tests against a real database.
+
+**[SportsTeamManager](https://github.com/Davestastny/SportsTeamManager)**: sports team management web app
+`ASP.NET Core MVC` `EF Core` `MySQL` `Identity` `xUnit`
+Layered architecture (Domain / Application / Infrastructure / Web), teams, players, trainings, attendance, matches and stats, with roles for admin, coach and player, plus unit tests.
+
+**[Team Portal](https://github.com/PavelJ04/team-portal)**: mobile app for a sports team (contributor, team of 2)
+`Angular` `Ionic` `Capacitor` `Firebase` `Playwright`
+Android and web app: event sign-ups, polls, announcements, membership fees paid via Czech QR payments, offline mode, local reminders and Firestore security rules.
+
+**[ViaGo Skutry](https://github.com/Davestastny/ViaGoSkutry)**: scooter rental web app · [live demo](https://via-go-skutry.vercel.app)
+`Angular` `TypeScript` `Vercel`
+
+---
+
+### 🌱 Currently learning
+
+- Mobile apps with **Angular + Ionic**
+- **Cryptology** (classical ciphers, RSA, digital signatures)
+- Working effectively with **AI tools** in development
+
+---
+
+### 📫 Contact
+
+[Portfolio](https://davestastny.github.io/Dave-Portfolio/) ·
+[davestastny@email.cz](mailto:davestastny@email.cz) ·
+[d_stastny@utb.cz](mailto:d_stastny@utb.cz) ·
+[Instagram](https://instagram.com/dejvstastny) ·
+[Facebook](https://www.facebook.com/profile.php?id=100009428596222)
